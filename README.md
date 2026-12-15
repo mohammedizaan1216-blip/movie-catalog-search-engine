@@ -243,9 +243,6 @@ Developed as a team project for CSCI 3110 at Middle Tennessee State University.
 - Dan Filipski
 - Evan Wagner
 
-Original repository:
-https://github.com/dfilipski/3110-sem-proj
-
 This repository serves as a personal portfolio copy of the collaborative project.
 
 ## Dataset Source
